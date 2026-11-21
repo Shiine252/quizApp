@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>Quick Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="quiz-card" aria-labelledby="page-title">
+    <header class="card-header">
+      <p class="eyebrow">A little challenge</p>
+      <h1 id="page-title">Quick Quiz</h1>
+    </header>
+
+    <section id="quiz-screen" aria-live="polite">
+      <div class="quiz-meta">
+        <p id="progress" class="progress">Question 1 of 10</p>
+        <p id="score" class="score">Score: 0</p>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+      <h2 id="question" class="question"></h2>
+      <div id="options" class="options" role="group" aria-label="Answer choices"></div>
+      <p id="feedback" class="feedback" aria-live="assertive"></p>
+      <button id="next-button" class="button button-primary next-button" type="button" disabled>Next</button>
+    </section>
+
+    <section id="result-screen" class="result-screen" aria-live="polite" hidden>
+      <p class="eyebrow">Quiz complete</p>
+      <h2 id="result-title">Your result</h2>
+      <p id="result-score" class="result-score"></p>
+      <p id="result-message" class="result-message"></p>
+      <button id="restart-button" class="button button-primary" type="button">Restart Quiz</button>
+    </section>
+    <noscript><p class="noscript">Please enable JavaScript to play the quiz.</p></noscript>
+  </main>
+</body>
+</html>

@@ -2,6 +2,10 @@
 
 A responsive multiple-choice quiz built with plain HTML, CSS, and JavaScript.
 
+## Live app
+
+[Open the quiz app](https://shiine-quizapp.netlify.app/)
+
 ## Run the app
 
 Keep these three files in the same folder:
